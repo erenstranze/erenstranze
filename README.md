@@ -1,15 +1,20 @@
-<div align="center">
-  <img src="./banner.png" width="100%" />
-</div>
-
+<table>
+  <tr>
+    <td width="60%">
+      <img src="./banner.png" width="100%" />
+    </td>
+    <td width="40%">
+      <img src="./code-visual.gif" width="100%" />
+    </td>
+  </tr>
+</table>
 <br>
 
 <div align="center">
-  <img src="./code-visual.gif" width="700" />
+
+## Frontend Developer
+
+Building modern web experiences.
+
 </div>
 
-<br>
-
-## About Me
-
-Frontend Developer focused on building modern web experiences.
