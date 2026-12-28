@@ -8,13 +8,3 @@
 </td>
 </tr>
 </table>
-<br>
-
-<div align="center">
-
-## Frontend Developer
-
-Building modern web experiences.
-
-</div>
-
