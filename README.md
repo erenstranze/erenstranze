@@ -1,3 +1,3 @@
 <div align="center">
-  <img src="./banner.png" width="68%" />
+  <img src="./banner.gif" width="100%" />
 </div>
